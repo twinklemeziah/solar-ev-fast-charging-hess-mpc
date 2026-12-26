@@ -1,0 +1,23 @@
+# OS / Editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+*.log
+
+# MATLAB / Simulink generated artifacts
+*.asv
+*.m~
+*.slxc
+*.autosave
+slprj/
+*_ert_rtw/
+*_grt_rtw/
+*.mexw64
+*.mexa64
+*.mexmaci64
+codegen/
